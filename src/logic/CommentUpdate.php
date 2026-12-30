@@ -7,6 +7,7 @@
  */
 
 use floor12\comments\models\Comment;
+use yii\web\BadRequestHttpException;
 
 class CommentUpdate
 {

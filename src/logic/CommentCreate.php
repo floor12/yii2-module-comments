@@ -12,6 +12,7 @@ use floor12\comments\models\Comment;
 use floor12\comments\models\CommentStatus;
 use floor12\comments\Module;
 use Yii;
+use yii\web\BadRequestHttpException;
 use yii\web\IdentityInterface;
 
 class CommentCreate
